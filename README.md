@@ -1,6 +1,17 @@
-# Hi, I’m ssharmacorp-cell 👋
+# Hi, I’m Sagar Kumar Sharma
 
-I build REST APIs in JavaScript. My current focus is how applications handle sign-in, keep sessions active, and revoke access when someone signs out.
+[Connect on LinkedIn](https://www.linkedin.com/in/sagar-kumar-sharma-a20bb5226/) · [Explore my portfolio](https://ssharmacorp-cell.github.io/)
+
+I work in business development at **OGIR.ai**, helping businesses use marketing automation to generate leads and engage customers. Outside work, I build JavaScript projects to explore how web products handle conversations, data and user accounts.
+
+## Personal projects
+
+| Project | What it does |
+| --- | --- |
+| [Sprig](https://github.com/ssharmacorp-cell/ai-chatbot) | Try a scripted conversation offline or connect the OpenAI API for live chat. |
+| [Folio](https://github.com/ssharmacorp-cell/expense-tracker) | Explore monthly cash flow and filter expenses by category in a local SQLite ledger. |
+| [Daybreak](https://github.com/ssharmacorp-cell/weather-dashboard) | Search cities and compare seven days of weather in local time. |
+| [Secure Authentication API](https://github.com/ssharmacorp-cell/secure-authentication-api) | Manage sign-ins across devices with independently revocable sessions. |
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-326B32?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-24292F?logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?logo=mongodb&logoColor=white)
 
